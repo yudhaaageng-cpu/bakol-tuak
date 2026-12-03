@@ -1,0 +1,1075 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Pesona Pantai Lombok - Surga Destinasi Bahari</title>
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+</head>
+
+<body>
+
+    <!-- NAVIGASI -->
+    <nav class="navbar">
+        <div class="nav-container">
+
+            <a href="#home" class="logo">
+                <i class="fa-solid fa-umbrella-beach"></i>
+                Lombok<span>Beaches</span>
+            </a>
+
+            <ul class="nav-links">
+                <li><a href="#home">Beranda</a></li>
+                <li><a href="#favorit">6 Pantai Favorit</a></li>
+                <li><a href="#kategori">Inspirasi & Kategori</a></li>
+                <li><a href="#tentang">Tentang</a></li>
+                <li><a href="#kontak">Kontak Saya</a></li>
+            </ul>
+
+        </div>
+    </nav>
+
+
+    <!-- HERO SECTION -->
+   
+<section class="hero">
+
+    <!-- BACKGROUND VIDEO -->
+    <video class="hero-video" autoplay muted loop playsinline>
+        <source src="video.mp4" type="video/mp4">
+    </video>
+
+    <!-- OVERLAY -->
+    <div class="hero-overlay"></div>
+
+    <!-- KONTEN BERANDA -->
+    <div class="hero-content">
+        <span class="tagline">Wonderful Lombok</span>
+
+        <h1>Pesona Keindahan Pulau Lombok</h1>
+
+        <p>
+            Nikmati keindahan pantai, laut biru,
+            dan pesona alam Pulau Lombok.
+        </p>
+
+        <!-- Pertahankan search-box kamu yang lama -->
+    </div>
+
+    <!-- Pertahankan wave-container kamu yang lama -->
+
+</section>
+
+            <!-- FITUR PENCARIAN -->
+            <div class="search-box">
+
+                <i class="fa-solid fa-magnifying-glass search-icon"></i>
+
+                <input
+                    type="text"
+                    id="searchInput"
+                    placeholder="Cari pantai (misal: Pink, Kuta, Surfing)..."
+                    onkeyup="filterPantai()"
+                >
+
+            </div>
+
+        </div>
+
+        <!-- GELOMBANG -->
+        <div class="wave-container">
+
+            <svg viewBox="0 0 1200 120"
+                preserveAspectRatio="none">
+
+                <path
+                    d="M321.39,56.44c58-10.79,114.16-30.13,
+                    172-41.86,82.39-16.72,168.19-17.73,
+                    250.45-.39C823.78,31,906.67,72,
+                    985.66,92.83c70.05,18.48,146.53,
+                    26.09,214.34,3V120H0V95.8C59.71,
+                    118.92,130.83,121.6,200,115.8,
+                    241.09,112.35,281.79,88.75,
+                    321.39,56.44Z"
+                    fill="#f8fafc">
+                </path>
+
+            </svg>
+
+        </div>
+
+    </header>
+
+
+    <!-- SECTION 6 PANTAI FAVORIT -->
+    <section id="favorit" class="container">
+
+        <div class="section-title">
+
+            <h2>6 Pantai Paling Favorit</h2>
+
+            <p>
+                Destinasi pantai terbaik di Lombok yang paling populer
+                dan wajib Anda kunjungi.
+            </p>
+
+        </div>
+
+
+        <div class="grid-pantai" id="gridFavorit">
+
+
+            <!-- PANTAI 1 -->
+            <div class="card"
+                data-nama="pantai pink tangsi jerowaru lombok timur pasir unik pink">
+
+                <div class="card-img-wrapper">
+
+                    <img
+                        src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=800&q=80"
+                        alt="Pantai Pink Tangsi">
+
+                    <span class="badge badge-star">
+                        <i class="fa-solid fa-star"></i> #1 Favorit
+                    </span>
+
+                    <span class="caption-tag">
+                        <i class="fa-solid fa-camera"></i>
+                        Foto: Pasir Merah Muda Tangsi
+                    </span>
+
+                </div>
+
+                <div class="card-content">
+
+                    <h3>Pantai Pink (Tangsi)</h3>
+
+                    <p class="location">
+                        <i class="fa-solid fa-location-dot"></i>
+                        Jerowaru, Lombok Timur
+                    </p>
+
+                    <p class="desc">
+                        Terkenal dengan pasirnya yang berwarna merah muda
+                        alami hasil pembiasan terumbu karang merah.
+                    </p>
+
+                    <div class="card-footer">
+
+                        <span class="tag">Pasir Unik</span>
+
+                        <a href="https://maps.google.com/?q=Pantai+Pink+Lombok"
+                            target="_blank"
+                            rel="noopener"
+                            class="btn-location">
+
+                            <i class="fa-solid fa-map-location-dot"></i>
+                            Peta
+
+                        </a>
+
+                    </div>
+
+                </div>
+            </div>
+
+
+            <!-- PANTAI 2 -->
+            <div class="card"
+                data-nama="pantai kuta lombok pujut lombok tengah merica mandalika">
+
+                <div class="card-img-wrapper">
+
+                    <img
+                        src="https://images.unsplash.com/photo-1510414842594-a61c69b5ae57?auto=format&fit=crop&w=800&q=80"
+                        alt="Pantai Kuta Lombok">
+
+                    <span class="badge badge-star">
+                        <i class="fa-solid fa-star"></i> #2 Favorit
+                    </span>
+
+                    <span class="caption-tag">
+                        <i class="fa-solid fa-camera"></i>
+                        Foto: Pesisir Kuta Mandalika
+                    </span>
+
+                </div>
+
+                <div class="card-content">
+
+                    <h3>Pantai Kuta Lombok</h3>
+
+                    <p class="location">
+                        <i class="fa-solid fa-location-dot"></i>
+                        Pujut, Lombok Tengah
+                    </p>
+
+                    <p class="desc">
+                        Pantai ikonik berdekatan dengan Sirkuit Mandalika,
+                        memiliki pasir unik berbentuk butiran merica.
+                    </p>
+
+                    <div class="card-footer">
+
+                        <span class="tag">Mandalika Area</span>
+
+                        <a href="https://maps.google.com/?q=Pantai+Kuta+Lombok"
+                            target="_blank"
+                            rel="noopener"
+                            class="btn-location">
+
+                            <i class="fa-solid fa-map-location-dot"></i>
+                            Peta
+
+                        </a>
+
+                    </div>
+
+                </div>
+            </div>
+
+
+            <!-- PANTAI 3 -->
+            <div class="card"
+                data-nama="pantai tanjung aan merese pujut lombok tengah bukit">
+
+                <div class="card-img-wrapper">
+
+                    <img
+                        src="https://images.unsplash.com/photo-1544551763-46a013bb70d5?auto=format&fit=crop&w=800&q=80"
+                        alt="Pantai Tanjung Aan">
+
+                    <span class="badge badge-star">
+                        <i class="fa-solid fa-star"></i> #3 Favorit
+                    </span>
+
+                    <span class="caption-tag">
+                        <i class="fa-solid fa-camera"></i>
+                        Foto: Teluk Tanjung Aan
+                    </span>
+
+                </div>
+
+                <div class="card-content">
+
+                    <h3>Pantai Tanjung Aan</h3>
+
+                    <p class="location">
+                        <i class="fa-solid fa-location-dot"></i>
+                        Pujut, Lombok Tengah
+                    </p>
+
+                    <p class="desc">
+                        Memiliki 2 jenis pasir yaitu putih halus dan merica
+                        serta pemandangan Bukit Merese yang menakjubkan.
+                    </p>
+
+                    <div class="card-footer">
+
+                        <span class="tag">Sunset & Bukit</span>
+
+                        <a href="https://maps.google.com/?q=Pantai+Tanjung+Aan+Lombok"
+                            target="_blank"
+                            rel="noopener"
+                            class="btn-location">
+
+                            <i class="fa-solid fa-map-location-dot"></i>
+                            Peta
+
+                        </a>
+
+                    </div>
+
+                </div>
+            </div>
+
+
+            <!-- PANTAI 4 -->
+            <div class="card"
+                data-nama="pantai selong belanak praya barat lombok tengah surfing pemula">
+
+                <div class="card-img-wrapper">
+
+                    <img
+                        src="https://images.unsplash.com/photo-1502680390469-be75c86b636f?auto=format&fit=crop&w=800&q=80"
+                        alt="Pantai Selong Belanak">
+
+                    <span class="badge badge-star">
+                        <i class="fa-solid fa-star"></i> #4 Favorit
+                    </span>
+
+                    <span class="caption-tag">
+                        <i class="fa-solid fa-camera"></i>
+                        Foto: Selong Belanak
+                    </span>
+
+                </div>
+
+                <div class="card-content">
+
+                    <h3>Pantai Selong Belanak</h3>
+
+                    <p class="location">
+                        <i class="fa-solid fa-location-dot"></i>
+                        Praya Barat, Lombok Tengah
+                    </p>
+
+                    <p class="desc">
+                        Surga bagi peselancar pemula dengan landasan
+                        pantai yang halus dan ombak yang konsisten.
+                    </p>
+
+                    <div class="card-footer">
+
+                        <span class="tag">Belajar Surfing</span>
+
+                        <a href="https://maps.google.com/?q=Pantai+Selong+Belanak"
+                            target="_blank"
+                            rel="noopener"
+                            class="btn-location">
+
+                            <i class="fa-solid fa-map-location-dot"></i>
+                            Peta
+
+                        </a>
+
+                    </div>
+
+                </div>
+            </div>
+
+
+            <!-- PANTAI 5 -->
+            <div class="card"
+                data-nama="pantai mawun praya barat lombok tengah teluk santai">
+
+                <div class="card-img-wrapper">
+
+                    <img
+                        src="https://images.unsplash.com/photo-1519046904884-53103b34b206?auto=format&fit=crop&w=800&q=80"
+                        alt="Pantai Mawun">
+
+                    <span class="badge badge-star">
+                        <i class="fa-solid fa-star"></i> #5 Favorit
+                    </span>
+
+                    <span class="caption-tag">
+                        <i class="fa-solid fa-camera"></i>
+                        Foto: Teluk Pantai Mawun
+                    </span>
+
+                </div>
+
+                <div class="card-content">
+
+                    <h3>Pantai Mawun</h3>
+
+                    <p class="location">
+                        <i class="fa-solid fa-location-dot"></i>
+                        Praya Barat, Lombok Tengah
+                    </p>
+
+                    <p class="desc">
+                        Teluk berbentuk lingkaran tapak kuda dengan bukit
+                        hijau mengapit pantai di kedua sisinya.
+                    </p>
+
+                    <div class="card-footer">
+
+                        <span class="tag">Teluk Privat</span>
+
+                        <a href="https://maps.google.com/?q=Pantai+Mawun+Lombok"
+                            target="_blank"
+                            rel="noopener"
+                            class="btn-location">
+
+                            <i class="fa-solid fa-map-location-dot"></i>
+                            Peta
+
+                        </a>
+
+                    </div>
+
+                </div>
+            </div>
+
+
+            <!-- PANTAI 6 -->
+            <div class="card"
+                data-nama="pantai senggigi batu layar lombok barat sunset agung">
+
+                <div class="card-img-wrapper">
+
+                    <img
+                        src="https://images.unsplash.com/photo-1506744038136-46273834b3fb?auto=format&fit=crop&w=800&q=80"
+                        alt="Pantai Senggigi">
+
+                    <span class="badge badge-star">
+                        <i class="fa-solid fa-star"></i> #6 Favorit
+                    </span>
+
+                    <span class="caption-tag">
+                        <i class="fa-solid fa-camera"></i>
+                        Foto: Sunset Pantai Senggigi
+                    </span>
+
+                </div>
+
+                <div class="card-content">
+
+                    <h3>Pantai Senggigi</h3>
+
+                    <p class="location">
+                        <i class="fa-solid fa-location-dot"></i>
+                        Batu Layar, Lombok Barat
+                    </p>
+
+                    <p class="desc">
+                        Ikon pariwisata tertua di Lombok dengan pemandangan
+                        sunset dan siluet Gunung Agung Bali.
+                    </p>
+
+                    <div class="card-footer">
+
+                        <span class="tag">Sunset Legend</span>
+
+                        <a href="https://maps.google.com/?q=Pantai+Senggigi+Lombok"
+                            target="_blank"
+                            rel="noopener"
+                            class="btn-location">
+
+                            <i class="fa-solid fa-map-location-dot"></i>
+                            Peta
+
+                        </a>
+
+                    </div>
+
+                </div>
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- SECTION KATEGORI -->
+    <section id="kategori" class="bg-light">
+
+        <div class="container">
+
+            <div class="section-title">
+
+                <h2>Inspirasi Pilihan Pantai Lombok</h2>
+
+                <p>
+                    Pilih pantai sesuai dengan aktivitas dan suasana
+                    liburan impian Anda.
+                </p>
+
+            </div>
+
+
+            <div class="kategori-grid">
+
+                <div class="kat-card">
+
+                    <i class="fa-solid fa-water"></i>
+
+                    <h3>Pantai Surfing</h3>
+
+                    <p>
+                        Desert Point (Bangko-Bangko) dan Pantai Mawi
+                        dengan ombak kelas dunia.
+                    </p>
+
+                </div>
+
+
+                <div class="kat-card">
+
+                    <i class="fa-solid fa-umbrella-beach"></i>
+
+                    <h3>Pantai Pasir Unik</h3>
+
+                    <p>
+                        Pantai Pink Tangsi dan Kuta Lombok
+                        dengan pasir butiran merica.
+                    </p>
+
+                </div>
+
+
+                <div class="kat-card">
+
+                    <i class="fa-solid fa-sun"></i>
+
+                    <h3>Sunset & Relax</h3>
+
+                    <p>
+                        Pantai Senggigi dan Pantai Malimbu
+                        dengan pemandangan matahari tenggelam.
+                    </p>
+
+                </div>
+
+
+                <div class="kat-card">
+
+                    <i class="fa-solid fa-fish"></i>
+
+                    <h3>Snorkeling & Diving</h3>
+
+                    <p>
+                        Pantai Gili Trawangan, Gili Meno,
+                        dan Gili Air dengan keanekaragaman penyu.
+                    </p>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+   <!-- SECTION KEINDAHAN PANTAI DAN PULAU LOMBOK -->
+<section id="tentang" class="about-lombok">
+
+    <div class="about-inner">
+
+        <!-- JUDUL -->
+        <div class="about-heading">
+
+            <span class="about-eyebrow">
+                Jelajahi Pesona Nusa Tenggara Barat
+            </span>
+
+            <h2>Keindahan Pantai dan Pulau Lombok</h2>
+
+            <p>
+                Dari garis pantai berpasir putih hingga pulau-pulau
+                kecil dengan air laut sebening kristal, temukan
+                sisi terbaik surga tropis Indonesia.
+            </p>
+
+        </div>
+
+
+        <!-- KONTEN UTAMA -->
+        <div class="about-feature">
+
+            <div class="about-feature-image">
+
+                <img
+                    src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=1400&q=85"
+                    alt="Keindahan Pantai Lombok">
+
+                <span class="about-image-label">
+                    <i class="fa-solid fa-location-dot"></i>
+                    Pesona alam Pulau Lombok
+                </span>
+
+            </div>
+
+
+            <div class="about-feature-copy">
+
+                <span class="small-title">
+                    Tentang Keindahan Lombok
+                </span>
+
+                <h3>
+                    Satu pulau, begitu banyak keajaiban alam.
+                </h3>
+
+                <p>
+                    Lombok dikenal dengan pantai-pantainya yang
+                    memikat, perbukitan hijau, dan laut biru yang
+                    jernih. Setiap kawasan menawarkan suasana
+                    berbeda: ada pantai untuk bersantai, ombak
+                    untuk berselancar, hingga perairan tenang
+                    untuk menikmati keindahan bawah laut.
+                </p>
+
+                <p>
+                    Tak jauh dari Pulau Lombok, gugusan Gili seperti
+                    Gili Trawangan, Gili Meno, dan Gili Air
+                    menghadirkan pengalaman liburan bahari yang
+                    khas. Keindahan alam inilah yang membuat
+                    Lombok layak dijelajahi lebih dekat.
+                </p>
+
+                <div class="about-points">
+
+                    <span>
+                        <i class="fa-solid fa-water"></i>
+                        Laut biru jernih
+                    </span>
+
+                    <span>
+                        <i class="fa-solid fa-umbrella-beach"></i>
+                        Pantai eksotis
+                    </span>
+
+                    <span>
+                        <i class="fa-solid fa-fish"></i>
+                        Wisata bawah laut
+                    </span>
+
+                </div>
+
+            </div>
+
+        </div>
+
+
+        <!-- GALERI FOTO -->
+        <h3 class="about-gallery-title">
+            Jelajahi Keindahan Alamnya
+        </h3>
+
+
+        <div class="about-gallery">
+
+            <!-- KARTU 1 -->
+            <article class="about-card">
+
+                <img
+                    src="https://images.unsplash.com/photo-1510414842594-a61c69b5ae57?auto=format&fit=crop&w=900&q=85"
+                    alt="Pantai Eksotis">
+
+                <div class="about-card-body">
+
+                    <span>Keajaiban Pesisir</span>
+
+                    <h3>Pantai Eksotis</h3>
+
+                    <p>
+                        Nikmati bentang pasir, debur ombak, dan
+                        pemandangan laut yang membuat suasana
+                        liburan terasa istimewa.
+                    </p>
+
+                </div>
+
+            </article>
+
+
+            <!-- KARTU 2 -->
+            <article class="about-card">
+
+                <img
+                    src="https://images.unsplash.com/photo-1512100356356-de1b84283e18?auto=format&fit=crop&w=900&q=85"
+                    alt="Pulau Tropis">
+
+                <div class="about-card-body">
+
+                    <span>Gugusan Pulau</span>
+
+                    <h3>Pesona Pulau Gili</h3>
+
+                    <p>
+                        Gili Trawangan, Gili Meno, dan Gili Air
+                        menawarkan suasana pulau kecil yang
+                        tenang dan panorama laut memukau.
+                    </p>
+
+                </div>
+
+            </article>
+
+
+            <!-- KARTU 3 -->
+            <article class="about-card">
+
+                <img
+                    src="https://images.unsplash.com/photo-1544551763-46a013bb70d5?auto=format&fit=crop&w=900&q=85"
+                    alt="Keindahan Bawah Laut">
+
+                <div class="about-card-body">
+
+                    <span>Keindahan Bahari</span>
+
+                    <h3>Dunia Bawah Laut</h3>
+
+                    <p>
+                        Jelajahi kehidupan laut, terumbu karang,
+                        dan pengalaman snorkeling atau diving
+                        di perairan sekitar Lombok.
+                    </p>
+
+                </div>
+
+            </article>
+
+        </div>
+
+
+        <!-- PESAN PENUTUP -->
+        <div class="about-bottom-note">
+
+            <strong>
+                <i class="fa-solid fa-leaf"></i>
+                Jaga Keindahan Lombok.
+            </strong>
+
+            Mari berwisata dengan bertanggung jawab:
+            tidak membuang sampah, tidak merusak terumbu karang,
+            dan selalu menghormati alam serta masyarakat setempat.
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- SECTION KEINDAHAN PANTAI DAN PULAU LOMBOK -->
+<section id="tentang" class="about-lombok">
+
+    <div class="about-inner">
+
+        <!-- JUDUL -->
+        <div class="about-heading">
+
+            <span class="about-eyebrow">
+                Jelajahi Pesona Nusa Tenggara Barat
+            </span>
+
+            <h2>Keindahan Pantai dan Pulau Lombok</h2>
+
+            <p>
+                Dari garis pantai berpasir putih hingga pulau-pulau
+                kecil dengan air laut sebening kristal, temukan
+                sisi terbaik surga tropis Indonesia.
+            </p>
+
+        </div>
+
+
+        <!-- KONTEN UTAMA -->
+        <div class="about-feature">
+
+            <div class="about-feature-image">
+
+                <img
+                    src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=1400&q=85"
+                    alt="Keindahan Pantai Lombok">
+
+                <span class="about-image-label">
+                    <i class="fa-solid fa-location-dot"></i>
+                    Pesona alam Pulau Lombok
+                </span>
+
+            </div>
+
+
+            <div class="about-feature-copy">
+
+                <span class="small-title">
+                    Tentang Keindahan Lombok
+                </span>
+
+                <h3>
+                    Satu pulau, begitu banyak keajaiban alam.
+                </h3>
+
+                <p>
+                    Lombok dikenal dengan pantai-pantainya yang
+                    memikat, perbukitan hijau, dan laut biru yang
+                    jernih. Setiap kawasan menawarkan suasana
+                    berbeda: ada pantai untuk bersantai, ombak
+                    untuk berselancar, hingga perairan tenang
+                    untuk menikmati keindahan bawah laut.
+                </p>
+
+                <p>
+                    Tak jauh dari Pulau Lombok, gugusan Gili seperti
+                    Gili Trawangan, Gili Meno, dan Gili Air
+                    menghadirkan pengalaman liburan bahari yang
+                    khas. Keindahan alam inilah yang membuat
+                    Lombok layak dijelajahi lebih dekat.
+                </p>
+
+                <div class="about-points">
+
+                    <span>
+                        <i class="fa-solid fa-water"></i>
+                        Laut biru jernih
+                    </span>
+
+                    <span>
+                        <i class="fa-solid fa-umbrella-beach"></i>
+                        Pantai eksotis
+                    </span>
+
+                    <span>
+                        <i class="fa-solid fa-fish"></i>
+                        Wisata bawah laut
+                    </span>
+
+                </div>
+
+            </div>
+
+        </div>
+
+
+        <!-- GALERI FOTO -->
+        <h3 class="about-gallery-title">
+            Jelajahi Keindahan Alamnya
+        </h3>
+
+
+        <div class="about-gallery">
+
+            <!-- KARTU 1 -->
+            <article class="about-card">
+
+                <img
+                    src="https://images.unsplash.com/photo-1510414842594-a61c69b5ae57?auto=format&fit=crop&w=900&q=85"
+                    alt="Pantai Eksotis">
+
+                <div class="about-card-body">
+
+                    <span>Keajaiban Pesisir</span>
+
+                    <h3>Pantai Eksotis</h3>
+
+                    <p>
+                        Nikmati bentang pasir, debur ombak, dan
+                        pemandangan laut yang membuat suasana
+                        liburan terasa istimewa.
+                    </p>
+
+                </div>
+
+            </article>
+
+
+            <!-- KARTU 2 -->
+            <article class="about-card">
+
+                <img
+                    src="https://images.unsplash.com/photo-1512100356356-de1b84283e18?auto=format&fit=crop&w=900&q=85"
+                    alt="Pulau Tropis">
+
+                <div class="about-card-body">
+
+                    <span>Gugusan Pulau</span>
+
+                    <h3>Pesona Pulau Gili</h3>
+
+                    <p>
+                        Gili Trawangan, Gili Meno, dan Gili Air
+                        menawarkan suasana pulau kecil yang
+                        tenang dan panorama laut memukau.
+                    </p>
+
+                </div>
+
+            </article>
+
+
+            <!-- KARTU 3 -->
+            <article class="about-card">
+
+                <img
+                    src="https://images.unsplash.com/photo-1544551763-46a013bb70d5?auto=format&fit=crop&w=900&q=85"
+                    alt="Keindahan Bawah Laut">
+
+                <div class="about-card-body">
+
+                    <span>Keindahan Bahari</span>
+
+                    <h3>Dunia Bawah Laut</h3>
+
+                    <p>
+                        Jelajahi kehidupan laut, terumbu karang,
+                        dan pengalaman snorkeling atau diving
+                        di perairan sekitar Lombok.
+                    </p>
+
+                </div>
+
+            </article>
+
+        </div>
+
+
+        <!-- PESAN PENUTUP -->
+        <div class="about-bottom-note">
+
+            <strong>
+                <i class="fa-solid fa-leaf"></i>
+                Jaga Keindahan Lombok.
+            </strong>
+
+            Mari berwisata dengan bertanggung jawab:
+            tidak membuang sampah, tidak merusak terumbu karang,
+            dan selalu menghormati alam serta masyarakat setempat.
+
+        </div>
+
+    </div>
+
+</section>
+
+        <!-- GALERI KEINDAHAN LOMBOK -->
+        <div class="keindahan-grid">
+
+            <div class="keindahan-card">
+
+                <img
+                    src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=800&q=80"
+                    alt="Keindahan Pantai Lombok">
+
+                <h3>Pantai Eksotis</h3>
+
+                <p>
+                    Nikmati pasir putih, air laut biru,
+                    dan pemandangan pantai yang menakjubkan.
+                </p>
+
+            </div>
+
+            <div class="keindahan-card">
+
+                <img
+                    src="https://images.unsplash.com/photo-1510414842594-a61c69b5ae57?auto=format&fit=crop&w=800&q=80"
+                    alt="Keindahan Pulau Tropis">
+
+                <h3>Pulau Tropis</h3>
+
+                <p>
+                    Jelajahi pulau-pulau kecil dengan
+                    pemandangan alam yang mempesona.
+                </p>
+
+            </div>
+
+            <div class="keindahan-card">
+
+                <img
+                    src="https://images.unsplash.com/photo-1544551763-46a013bb70d5?auto=format&fit=crop&w=800&q=80"
+                    alt="Keindahan Laut Lombok">
+
+                <h3>Pesona Bawah Laut</h3>
+
+                <p>
+                    Temukan keindahan terumbu karang,
+                    ikan tropis, dan pengalaman snorkeling.
+                </p>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+    <!-- SECTION KONTAK -->
+    <section id="kontak" class="bg-light kontak-section">
+
+        <div class="container">
+
+            <div class="section-title">
+
+                <h2>Kontak Saya</h2>
+
+                <p>
+                    Punya pertanyaan atau saran tentang wisata
+                    pantai Lombok? Silakan hubungi saya.
+                </p>
+
+            </div>
+
+            <div class="kontak-content">
+
+                <p>
+                    <strong>Email:</strong>
+
+                    <a href="mailto:emailanda@example.com">
+                        emailanda@example.com
+                    </a>
+                </p>
+
+                <p>
+                    <strong>Website:</strong>
+                    LombokBeaches
+                </p>
+
+                <p class="kontak-note">
+                    Terima kasih telah mengunjungi website kami.
+                </p>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- FOOTER -->
+    <footer>
+
+        <div class="container">
+
+            <p>
+                &copy; 2026 Wisata Pantai Lombok.
+                Dibuat untuk Keindahan Bahari Indonesia.
+            </p>
+
+        </div>
+
+    </footer>
+
+
+    <!-- JAVASCRIPT PENCARIAN PANTAI -->
+    <script>
+
+        function filterPantai() {
+
+            const input = document
+                .getElementById('searchInput')
+                .value
+                .toLowerCase();
+
+            const cards = document.querySelectorAll(
+                '#gridFavorit .card'
+            );
+
+            cards.forEach(card => {
+
+                const dataNama = card.getAttribute('data-nama');
+
+                if (dataNama.includes(input)) {
+
+                    card.style.display = 'block';
+
+                } else {
+
+                    card.style.display = 'none';
+
+                }
+
+            });
+
+        }
+
+    </script>
+
+</body>
+</html>
